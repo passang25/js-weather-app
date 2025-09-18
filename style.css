@@ -1,0 +1,185 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+h1{
+  margin-top: 40px;
+    text-align: center;
+    font-style: italic;
+    letter-spacing: 2px;
+    letter-spacing: 5px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.main-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  border-radius: 12px;
+  max-width: 500px;   /* allow shrink on smaller screens */
+  width: 90%;         /* take 90% of screen on mobile */
+  min-height: 700px; 
+  height:100%;
+  max-height: 100%; /* flexible height */
+  margin: 20px auto;  /* center with spacing */
+  padding: 15px;
+  align-items: center;
+  background: #f9f9f9;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  transition: all 0.3s ease-in-out; /* smooth animation */
+  perspective: 1000px; /* Enables 3D depth */
+}
+
+
+/*
+.main-container:hover {
+  transform: translateY(-8px);
+}
+*/
+
+
+.main-container input {
+    width:300px;
+    height: 40px;
+    border: none;
+    border-radius: 9px;
+    display: block;
+    margin: 0 auto;
+    text-align: center;
+    font-style:italic;
+    letter-spacing: 9px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    font-size: 16px;
+}
+
+
+.main-container input:hover{
+    transform: translateY(-2px); /* moves box slightly up */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3); /* deeper shadow */
+}
+
+button{
+    width: 200px;
+    margin: 0 auto;
+    height: 40px;
+    border: 2px solid black;
+    background-color: lightslategray;
+    transform: backgroung-color 0.3s ease;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    font-style: italic;
+    font-size: 17px;
+    letter-spacing: 3px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+button:hover{
+    background-color: darkblue;
+    color: white;
+    cursor: pointer;
+}
+
+
+
+
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f0f0f0; /* default solid background */
+  color: black;
+  text-align: center;
+  transition: background 0.5s ease-in-out;
+}
+
+#weatherBox {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 20px;
+  border-radius: 12px;
+  background: #f0f0f0;
+  transition: all 0.3s ease-in-out; /* smooth animation */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  perspective: 1000px;
+}
+
+/* On hover */
+#weatherBox:hover {
+  transform: translateY(-8px); /* moves box slightly up */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3); /* deeper shadow */
+  cursor: pointer;
+}
+
+#forecast {
+  display: flex;
+  flex-wrap: wrap; /* allow cards to move to new row */
+  gap: 10px;
+  margin-top: 10px;
+  justify-content: center;
+  transition: all 0.3s ease-in-out; /* smooth animation */
+}
+
+#forcast:hover{
+  transform: translateY(-8px); /* moves box slightly up */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3); /* deeper shadow */
+}
+
+
+.forecast-day {
+  background: #fff;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Forecast container */
+#forecast {
+  display: flex;
+  flex-wrap: wrap;   /* allows cards to move to new row */
+  gap: 10px;         /* spacing between cards */
+  justify-content: center; /* center them */
+  margin-top: 10px;
+}
+
+/* Forecast cards */
+.day {
+  flex: 1 1 120px;   /* responsive width */
+  max-width: 150px;  /* don’t let it grow too much */
+  min-width: 100px;  /* don’t shrink too small */
+  background: white;
+  padding: 10px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+
+
+/* Desktop screens (>= 768px) */
+@media (min-width: 768px) {
+  .main-container {
+    max-width: 900px;   /* expand on desktop */
+    padding: 10px;
+  }
+
+  #forecast {
+    justify-content: space-evenly; /* spread forecast cards */
+  }
+
+  .forecast-day {
+    flex: 1 1 calc(20% - 10px); /* 5 cards in a row */
+    max-width: 100px;
+  }
+}
+
+/* Large screens (>= 1200px) 
+@media (min-width: 1200px) {
+  .main-container {
+    max-width: 1100px; 
+  }
+}
+  */
